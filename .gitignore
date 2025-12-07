@@ -1,0 +1,21 @@
+# Node / dependencies
+node_modules/
+package-lock.json
+
+# Build output
+dist/
+
+# Test artifacts
+allure-results/
+allure-report/
+artifacts/
+
+# Local environment and OS files
+.env
+.env.local
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
